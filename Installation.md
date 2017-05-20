@@ -1,1 +1,6 @@
-Test
+- Install and enable `lightdm` and `lightdm-webkit2-greeter`
+- In the terminal, cd to `/usr/share/lightdm-webkit/themes/`
+- Clone this repository (`git clone https://github.com/Wavum/lightdm-webkit-material-dark.git material-dark`)
+- Enable the theme in your `/etc/lightdm/lightdm-webkit2-greeter.conf`
+- Search for `greeter` section
+- Set `webkit-theme` to `material-dark`
